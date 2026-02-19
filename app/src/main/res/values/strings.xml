@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusMode</string>
+    <string name="accessibility_service_label">FocusMode Blocker</string>
+    <string name="accessibility_service_description">FocusMode uses accessibility to detect when a blocked app is opened during your focus session, so it can redirect you back to your work.</string>
+</resources>

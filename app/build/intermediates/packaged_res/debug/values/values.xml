@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F7F8FC</color>
+    <color name="card_active_bg">#EEF1FF</color>
+    <color name="card_idle_bg">#F5F5F5</color>
+    <color name="colorAccent">#6C63FF</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnSurface">#1A1A2E</color>
+    <color name="colorPrimary">#6C63FF</color>
+    <color name="colorPrimaryDark">#4B44B8</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="green_active">#00C853</color>
+    <color name="overlay_bg">#1A0F3D</color>
+    <color name="purple_dark">#4B44B8</color>
+    <color name="purple_primary">#6C63FF</color>
+    <color name="red_stop">#F44336</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <string name="accessibility_service_description">FocusMode uses accessibility to detect when a blocked app is opened during your focus session, so it can redirect you back to your work.</string>
+    <string name="accessibility_service_label">FocusMode Blocker</string>
+    <string name="app_name">FocusMode</string>
+    <style name="Theme.FocusMode" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorPrimaryVariant">@color/purple_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+    </style>
+    <style name="Theme.FocusMode.Overlay" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/overlay_bg</item>
+        <item name="android:statusBarColor">@color/overlay_bg</item>
+        <item name="android:navigationBarColor">@color/overlay_bg</item>
+        <item name="colorPrimary">@color/white</item>
+        <item name="android:windowIsTranslucent">false</item>
+    </style>
+</resources>

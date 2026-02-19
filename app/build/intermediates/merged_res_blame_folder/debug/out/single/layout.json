@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "C:\\Users\\galvi\\.gradle\\daemon\\8.13\\com.focusmode.app-mergeDebugResources-39:\\layout\\activity_block_overlay.xml",
+        "source": "C:\\Users\\galvi\\.gradle\\daemon\\8.13\\com.focusmode.app-main-42:\\layout\\activity_block_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\galvi\\.gradle\\daemon\\8.13\\com.focusmode.app-mergeDebugResources-39:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\galvi\\.gradle\\daemon\\8.13\\com.focusmode.app-main-42:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.focusmode.app-mergeDebugResources-39:/layout/activity_main.xml",
+        "source": "com.focusmode.app-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\galvi\\.gradle\\daemon\\8.13\\com.focusmode.app-mergeDebugResources-39:\\layout\\activity_focus_configuration.xml",
+        "source": "C:\\Users\\galvi\\.gradle\\daemon\\8.13\\com.focusmode.app-main-42:\\layout\\activity_focus_configuration.xml"
+    },
+    {
+        "merged": "C:\\Users\\galvi\\.gradle\\daemon\\8.13\\com.focusmode.app-mergeDebugResources-39:\\layout\\item_app.xml",
+        "source": "C:\\Users\\galvi\\.gradle\\daemon\\8.13\\com.focusmode.app-main-42:\\layout\\item_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\galvi\\.gradle\\daemon\\8.13\\com.focusmode.app-mergeDebugResources-39:\\layout\\activity_app_selection.xml",
+        "source": "C:\\Users\\galvi\\.gradle\\daemon\\8.13\\com.focusmode.app-main-42:\\layout\\activity_app_selection.xml"
+    }
+]
